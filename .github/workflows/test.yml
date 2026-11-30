@@ -44,7 +44,7 @@ jobs:
         -   name: Install
             run: >
                 pip install
-                .[${{ matrix.python-version == '3.15' && 'test,update' || 'browse,institutions,test,update' }}]
+                .[${{ matrix.python-version == '3.15' && 'update' || 'browse,institutions,update' }}] --group test
 
         -   name: Post-install
             run: |
